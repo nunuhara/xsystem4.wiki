@@ -10,5 +10,4 @@ None.
 Push an immediate value onto the stack.
 
 ### Example
-
-`PUSH 0xFFFFFFFF`
+    PUSH 0xFFFFFFFF ; stack: [-1]
