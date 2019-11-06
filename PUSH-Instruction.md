@@ -1,5 +1,3 @@
-## Push
-
 `PUSH <value>`
 
 ### Instruction Arguments
