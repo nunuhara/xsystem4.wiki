@@ -13,4 +13,4 @@ Push a value from a page onto the stack.
 ### Example
     PUSHLOCALPAGE ; stack: [pageno]
     PUSH 0x0      ; stack: [pageno, 0]
-    REF           ; stack: [v], where v = page[varno]
+    REF           ; stack: [v], where v = localpage[0]
