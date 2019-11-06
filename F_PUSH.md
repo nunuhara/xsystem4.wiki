@@ -11,4 +11,4 @@ Push a floating point value to the stack.
 
 ### Example
 
-    F_PUSH 0x42200000 ; push 40.0
+    F_PUSH 0x42200000 ; stack: [40.0]
