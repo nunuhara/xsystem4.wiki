@@ -4,7 +4,7 @@
 None.
 
 ### Stack Arguments
-`int32 Value` - The value to duplicate
+`int32 value` - The value to duplicate
 
 ### Description
 Duplicate the value at the top of the stack, splicing it in two spaces back.
