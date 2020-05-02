@@ -10,7 +10,7 @@ None.
 Increase the reference count of a page.
 
 ### Example
-In this example, a reference to global variable 0 is assigned to global variable 3 (which is a reference variable). The reference count of the local page is then incremented so that the variable is not deleted when the current function returns:
+In this example, a reference to local variable 0 is assigned to global variable 3 (which is a reference variable). The reference count of the local page is then incremented so that the variable is not deleted when the current function returns:
 
     PUSHGLOBALPAGE ; stack: [ref_pageno]
     PUSH 0x3       ; stack: [ref_pageno, 3]
